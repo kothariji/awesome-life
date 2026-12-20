@@ -34,6 +34,7 @@ Welcome to **Awesome Life**, a curated list of resources and links to help you l
 - [Todoist](https://todoist.com/) - A task management tool to organize your life.
 - [Pomodoro Technique](https://francescocirillo.com/pages/pomodoro-technique) - A time management method to boost productivity.
 - [Getting Things Done (GTD)](https://gettingthingsdone.com/) - A productivity framework for managing tasks effectively.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Mindfulness and Meditation
 
